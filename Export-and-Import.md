@@ -64,6 +64,17 @@ Any entity that can not be directly encoded/decoded by the core implementation w
 
 Also `EntityProcessor<>` implementations should not assume anything about the data they are working with. For example, even though a `WorkflowActionForm` must have the `Actions` property, the processor should not assume it exists since another processor may have done something custom with it and stored it under a different name.
 
+# Supported Root Entity Types
+
+While importing should never really need any custom logic (other than some `EntityProcessor<>` implementations), exporting needs just a little bit of extra logic to determine which entities should get new Guids. Currently we only support exporting a `WorkflowType` via the `ExportWorkflowType()` method. Other methods should be generated to support new root entity types. A few examples that come to mind as potentially good targets:
+
+* ExportPage
+* ExportSite
+* ExportGroup (as in export a single group, might need some extra logic to handle recursion options)
+* ExportGroupTree
+* ExportDefinedType
+* Others?
+
 # Future Proofing
 
 It would be good to include some version information with the encoded `DataContainer`. I would say the Rock version and also Version numbers of any used `EntityProcessor<>` implementations (these would also need to be defined with version numbers). This way, on import a check can be done to see if the current versions available meet or exceed these version numbers. If not a _warning_ could be displayed informing the user that even though the import might succeed, data may not be created correctly and verify that they wish to continue.
