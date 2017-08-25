@@ -29,6 +29,13 @@ The following configuration options are available:
 * Icon CSS Class - if a valid string is provided here it will be displayed to the left of the title in the header.
 * Default Layout - The default layout that new users will be given if they have not customized their view yet.
 * Blocks - Which blocks are visible by default to new users, and which are required (cannot be removed).
+  * Required - If checked the user will not be able to remove the block from their dashboard.
+  * Visible By Default - If checked the bock will be visible to the user upon viewing their dashboard for the first time.
+  * Default Row - The row number the block will be placed in when it becomes visible for the first time.
+  * Default Column - The column number the block will be placed inside the row when it becomes visible for the first time.
+  * Default Order - The order (0 on top) the block will be placed in the column when it becomes visible for the first time.
+
+Laying out your dashboard for the first time can take a little trial and error. To help with this you can pass `ClearConfig=true` on the query string when loading the page and it will clear your _user_ configuration and give you a default dashboard.
 
 ## Blocks
 
@@ -52,7 +59,10 @@ Beyond that, each block can be moved around by dragging it from the 3-bar icon i
 
 ## Making things look pretty
 
-If you notice, the dashboard block "widgets" get their own header. This can make things look weird when using something like the `Defined Value List` block which already has a panel header. There is a CSS class you can apply to a blocks Advanced Settings, CSS Class to make it look prettier when it has a full panel itself: `dashboard-panel-widget`. That will do some CSS trickery to make that block look nicer.
+If you notice, the dashboard block "widgets" get their own header. This can make things look weird when using something like the `Defined Value List` block which already has a panel header. There are a few CSS classes you can apply to a blocks Advanced Settings `CSS Class` to improve the display.
+* `dashboard-panel-block`: Removes the extra padding and borders around the block's panel to make it feel more snug.
+* `dashboard-panel-hide-title`: Hides the header area of the embedded block.
+* `icon-`: You can use these prefixes to indicate which Icon you want displayed in the widget's header. The `icon-` is stripped out and the remaining class name is used. So if you enter `icon-fa icon-fa-line-chart` you would end up with the line chart icon of `fa fa-line-chart`.
 
 ## Ideas for where to use this block
 
