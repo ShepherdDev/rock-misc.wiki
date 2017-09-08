@@ -48,7 +48,7 @@ If you really really really want to function in a monolithic structure then you 
 
 Work is done and committed to the `develop-xyz` branches and when ready for release, merged into the `master` branch. You may also use `feature-` branches if you have multiple people working on a single plugin, in which case we recommend something like `feature-dh-plugin-a-feature_name` where `dh` == initials of the feature author.
 
-### Migrating Monolithic Repositories
+### Migrating Existing Monolithic Repositories
 
 TBD
 
