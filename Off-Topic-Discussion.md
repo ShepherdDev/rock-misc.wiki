@@ -35,6 +35,19 @@ The scraper will then periodically check **all** branches for files matching the
 
 > Note: We reserve the right to limit branch scraping in the future. We recommend you conform to standards of using `develop`, `develop-` prefix or `feature-` prefix when doing feature development.
 
+### New Monolithic Repositories
+
+If you really really really want to function in a monolithic structure then you need to adhere to a few rules to help keep this organized for the scraper and other developers.
+
+1. The `master` branch is reserved for "release" ready code.
+2. Branching strategy should follow:
+
+- master
+- develop-plugin-a
+- develop-plugin-b
+
+Work is done and committed to the `develop-xyz` branches and when ready for release, merged into the `master` branch. You may also use `feature-` branches if you have multiple people working on a single plugin, in which case we recommend something like `feature-dh-plugin-a-feature_name` where `dh` == initials of the feature author.
+
 ### Migrating Monolithic Repositories
 
 TBD
