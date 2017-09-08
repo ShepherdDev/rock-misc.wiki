@@ -29,6 +29,8 @@ This would indicate that the plugin called `Room Management` has files in the `/
 
 A repository is registered with the scraper by having the `rock-rms` tag on it.
 
+Repositories are scraped by using the GitHub API which allows listing of files in a particular branch.
+
 The scraper will then periodically check **all** branches for files matching the `rockplugin.json` or `rockplugin-*.json` names and process them. If the branch is `master` then the plugin is considered to be in a stable state, otherwise it is considered to be in _some form_ of development/testing.
 
 > Note: We reserve the right to limit branch scraping in the future. We recommend you conform to standards of using `develop`, `develop-` prefix or `feature-` prefix when doing feature development.
