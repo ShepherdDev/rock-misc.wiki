@@ -8,9 +8,9 @@ With the Self Service Background Check, that paper form is removed. You probably
 
 There is currently no built-in method in Rock for sharing Workflows. So you will need to install a helper block to do this. This block is in beta but has worked very well for many people. Because it is in beta it does not exist in the plug-in shop just yet. You will need to manually install it.
 
-One the two files are in place, go into Rock and create a new page. I suggest going to the Plugins page and creating it there. Call it `Share Workflow` and add the new `Shepherd Church > Misc > Share Workflow` block to the page. You can now export and import workflows.
-
 Go to the [Releases](https://github.com/ShepherdDev/rock-misc/releases) page and download the Share Workflow release. Extract the contents into your RockWeb folder (this is often C:\inetpub\wwwroot). Do not overwrite anything that already exists. The zip file contains the full directory structure that needs to be created, so just copy what is missing.
+
+Once the these files are in place, go into Rock and create a new page. I suggest going to the Plugins page and creating it there. Call it `Share Workflow` and add the new `Shepherd Church > Misc > Share Workflow` block to the page. You can now export and import workflows.
 
 ## Import New Workflow
 
